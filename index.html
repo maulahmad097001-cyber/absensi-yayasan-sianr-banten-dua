@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absensi - Yayasan Sianr Banten Dua</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <img src="assets/images/logo.png" alt="Logo Yayasan" class="logo">
+            <h1>Sistem Absensi</h1>
+            <h2>Yayasan Sianr Banten Dua</h2>
+        </header>
+
+        <!-- Form Absensi -->
+        <section class="absensi-form">
+            <h3>Form Absensi</h3>
+            <form id="formAbsensi">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="tanggal">Tanggal:</label>
+                    <input type="date" id="tanggal" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="waktu">Waktu:</label>
+                    <input type="time" id="waktu" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="status">Status:</label>
+                    <select id="status" required>
+                        <option value="">Pilih Status</option>
+                        <option value="Hadir">Hadir</option>
+                        <option value="Izin">Izin</option>
+                        <option value="Sakit">Sakit</option>
+                        <option value="Alpha">Alpha</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="keterangan">Keterangan:</label>
+                    <textarea id="keterangan" rows="3"></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">Simpan Absensi</button>
+            </form>
+        </section>
+
+        <!-- Daftar Absensi -->
+        <section class="daftar-absensi">
+            <h3>Daftar Absensi</h3>
+            <div class="controls">
+                <input type="text" id="search" placeholder="Cari nama...">
+                <button onclick="filterAbsensi()">Cari</button>
+                <button onclick="resetFilter()">Reset</button>
+            </div>
+            <div id="listAbsensi" class="absensi-list">
+                <!-- Data absensi akan muncul di sini -->
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Yayasan Sianr Banten Dua. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
